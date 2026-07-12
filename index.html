@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<div id="photoViewer">
+    <div id="closeViewer">✖</div>
+    <img id="viewerImg">
+    <div id="quoteBox">
+        <p id="viewerQuote"></p>
+        <div id="photoCount"></div>
+    </div>
+    <div id="viewerHearts"></div>
+</div>
+<canvas id="fireworks"></canvas>
+<body>
+  <div id="loader">
+
+    <div class="loader-heart">❤️</div>
+
+    <h2 id="loadingText"></h2>
+
+    <p>Just a moment, Bangaram 💖</p>
+
+    <div class="progress">
+
+        <div class="progress-bar"></div>
+
+    </div>
+
+</div>
+  <audio id="bgMusic" loop>
+    <source src="music/birthday.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn">🎵</button>
+  <div class="hearts">
+    <span>❤️</span>
+    <span>💖</span>
+    <span>💕</span>
+    <span>💗</span>
+    <span>💝</span>
+    <span>❤️</span>
+    <span>💖</span>
+    <span>💕</span>
+</div>
+<section id="welcome">
+
+<h1>Happy Birthday ❤️</h1>
+
+<h2>My Dear Bangaram</h2>
+
+<p>
+Today is the most beautiful day because
+it's the day you came into this world.
+</p>
+<div class="gift-box" id="startBtn">
+
+<div class="lid"></div>
+
+<div class="box"></div>
+
+<div class="ribbon-v"></div>
+
+<div class="ribbon-h"></div>
+
+</div>
+
+<p class="gift-text">
+Tap the Gift ❤️
+</p>
+</section>
+<div class="hearts">
+</div>
+<section id="letter" class="hidden">
+
+<h2>A Letter For You ❤️</h2>
+
+<div class="envelope" id="envelope">
+
+<div class="envelope-lid"></div>
+
+<div class="envelope-body"></div>
+
+<div class="heart">❤️</div>
+
+</div>
+
+<p class="tapText">
+Tap the Envelope 💌
+</p>
+
+<div id="message" class="hidden">
+
+<p>
+
+Happy Birthday, My Love ❤️
+
+Even though we're miles apart,
+my heart is always with you.
+
+Thank you for making my life beautiful.
+
+Every day with you feels special.
+
+I promise to love you,
+support you,
+and stand beside you forever.
+
+Happy Birthday once again,
+My Bangaram ❤️
+
+</p>
+
+<button id="memoryBtn">
+
+Our Memories 📸
+
+</button>
+
+</div>
+
+</section>
+<section id="gallery" class="hidden">
+
+<h2>📸 Our Beautiful Memories ❤️</h2>
+
+<!-- Featured Photo -->
+
+<div class="featured-photo">
+
+<img src="images/Photo1.jpg" id="mainPhoto">
+
+<p class="caption">
+The most beautiful part of my life is You ❤️
+</p><p class="caption">
+Tap below picture ❤️
+</p>
+
+</div>
+
+<!-- Gallery -->
+
+<div class="gallery">
+
+<div class="photo-card"><img src="images/Photo2.jpg"></div>
+
+<div class="photo-card"><img src="images/Photo3.jpg"></div>
+
+<div class="photo-card"><img src="images/Photo4.jpg"></div>
+
+<div class="photo-card"><img src="images/Photo5.jpg"></div>
+
+<div class="photo-card"><img src="images/Photo6.jpg"></div>
+
+<div class="photo-card"><img src="images/Photo7.jpg"></div>
+
+<div class="photo-card"><img src="images/Photo8.jpg"></div>
+
+<div class="photo-card"><img src="images/Photo9.jpg"></div>
+
+<div class="photo-card"><img src="images/Photo10.jpg"></div>
+
+</div>
+
+<button id="timelineBtn">
+Our Journey ❤️
+</button>
+
+</section>
+<section id="timeline" class="hidden">
+
+<h2>❤️ Our Journey ❤️</h2>
+
+<div class="timeline">
+
+    <div class="event">
+        <div class="circle">🌸</div>
+        <div class="content">
+            <h3>October 22 2024</h3>
+            <p>The day our paths crossed for the first time..</p>
+        </div>
+    </div>
+
+    <div class="event">
+        <div class="circle">❤️</div>
+        <div class="content">
+            <h3>November 30 2024</h3>
+            <p>The day our hearts became one..</p>
+        </div>
+    </div>
+
+    <div class="event">
+        <div class="circle">🎂</div>
+        <div class="content">
+            <h3>July 14 2026</h3>
+            <p>Celebrating the birthday of the most beautiful girl in my life..</p>
+        </div>
+    </div>
+
+    <div class="event">
+        <div class="circle">💍</div>
+        <div class="content">
+            <h3>Forever♾️</h3>
+            <p>I'll be with you and support you....</p>
+        </div>
+    </div>
+
+</div>
+
+<button id="giftSectionBtn">
+My Gifts For You 🎁
+</button>
+</section>
+<section id="gifts" class="hidden">
+
+<h2>🎁 My Gifts For You 🎁</h2>
+
+<div class="gift-card">
+
+<img src="images/Lip.jpg" alt="Dolphin Lamp">
+
+<h3>💄 Lip Gloss</h3>
+
+<p>
+This lip gloss will add additional beauty to the worlds beautiful smile. ❤️
+</p>
+
+</div>
+
+<div class="gift-card">
+
+<img src="images/radhakrishna.jpg" alt="Radha Krishna Diary">
+
+<h3>📖 Radha Krishna Diary</h3>
+
+<p>
+May every page remind you of our love, faith, and the beautiful memories we'll continue to create together. 💖
+</p>
+
+</div>
+
+<button id="loveBtn">
+20 Reasons Why I Love You ❤️
+</button>
+
+</section>
+<section id="reasons" class="hidden">
+
+<h2>❤️ 20 Reasons Why I Love You ❤️</h2>
+
+<div id="reasonCard">
+
+<p id="reasonText">
+Tap the button below ❤️
+</p>
+
+</div>
+
+<button id="nextReason">
+Show Next Reason 💖
+</button>
+
+<p id="reasonCount">
+0 / 20
+</p>
+
+<button id="finalBtn">
+Final Surprise 🎆
+</button>
+
+</section>
+<section id="final" class="hidden">
+
+<h1 class="glow">🎉 Happy Birthday Aishu maa 🎉</h1>
+
+<h2>❤️ My Bangaram ❤️</h2>
+
+<p class="finalMessage">
+
+Distance may separate us today,
+but nothing can separate our hearts.
+
+Thank you for being my biggest happiness,
+my peace, my strength, and my forever.
+
+I can't wait for the day we celebrate
+your birthday together.
+
+Until then...
+
+Always remember,
+
+You are the most beautiful part of my life.
+
+❤️ I Love You Forever ❤️
+
+</p>
+
+<h3 class="signature">
+Forever Yours,<br>
+Kanna❤️
+</h3>
+
+<button id="restartBtn">
+🔄 Relive Our Journey
+</button>
+
+</section>
+<section id="lastSurprise" class="hidden">
+
+<div class="finalEnvelope" id="finalEnvelope">
+
+<div class="finalLid"></div>
+
+<div class="finalBody"></div>
+
+<div class="seal">💖</div>
+
+</div>
+
+<p>Tap the Envelope ❤️</p>
+
+<div id="lastLetter" class="hidden">
+
+<h2>To My Bangaram ❤️</h2>
+
+<p>
+
+If you're reading this...
+
+It means you've reached the end of this little surprise.
+
+But our love story doesn't end here.
+
+Every sunrise reminds me of a new beginning with you.
+
+Every night reminds me how lucky I am to have you.
+
+No matter where life takes us...
+
+I'll always stand beside you.
+
+Happy Birthday, My Love.
+
+Thank you for being my everything.
+
+❤️ Forever Yours ❤️
+I LOVE YOU MY LIFE 😘💓, WIFE,😘💗 PELLAM💖💕, SRIMATHI😘💞💗, BANGARAM💖💝, DEAR💕💝🌷, DARLING💗💓😘, AMMADI😘💞💞💗, CHINPILLA💓💞💗💖💝🌷, KANAMMA 🫂🫂, BUJJI❤😘, KANMUMMY😍🥰💗, MUMMY ❤🫂💓💞, MY LOVE💓💞💗.., MY EVERYTHING..💓💞💗🥰😍🌷💝💕💖❤🫂❤🫂💖💕🌷💓💗💗😍😘
+<br><br>
+
+<b>— Kanna</b>
+
+</p>
+
+</div>
+
+</section>
+</body>
+
+<script src="script.js"></script>
+
+</html>
